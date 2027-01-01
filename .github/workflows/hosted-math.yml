@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '16719b135c842f3cb6ed2b063bd321c7e05859b7'
+      CAPTURE_REVISION: '79a03b181d8dde48e1ec8dc653636f37172a8828'
       PROOF_PAGE: 'science/bound.md'
     steps:
       - name: Check out validation helper source
