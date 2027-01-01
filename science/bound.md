@@ -6,7 +6,7 @@ Fix t. For any distribution p on strings, feed the coherent superposition of z w
 
 Dilate the receiver including all reports to an isometry. Project each normalized received branch onto the correct returned spin label. The remaining vectors have norm at most one, so their pairwise inner products have modulus at most one. Overlap with the reference-tagged input therefore bounds the fidelity above by
 
-> `E_(z,y drawn independently from p) exp(−g ‖A(z−y)‖²/2),`
+> E\_(z,y drawn independently from p) exp(−g ‖A(z−y)‖²/2),
 
 using E ≥ E₀. This input is available for any choice of p. The remaining task is geometric.
 
@@ -24,13 +24,13 @@ For independent strings z,y, the coordinates of z−y are independent, centered,
 
 If n > m−1, write sⱼ for row j of the sign matrix before multiplying by √wⱼ, and let ρⱼₗ = sⱼ·sₗ/n. Choosing z equal to sⱼ yields
 
-> `Σ_l w_l ρⱼₗ² ≤ D²/n² ≤ C²/(m−1).`
+> Σ\_l w\_l ρⱼₗ² ≤ D²/n² ≤ C²/(m−1).
 
 Consequently every weight is at most C²/(m−1). Set δ = m^(−1/4) and retain rows with weight at least (1−δ)/m. Discarded rows have total weight at most 1−δ, so at least δ(m−1)/C² rows remain. For each j the sum of ρⱼₗ² over retained l is bounded by a constant, by the same inequality. Choose p by drawing a uniform retained row and taking its sign string. Two independent rows have correlation tending to zero in probability, including the vanishing chance of coincident indices.
 
 For distinct rows j,l, use just output coordinates j and l. Their squared distance is at least
 
-> `n² (wⱼ+wₗ) (1−ρⱼₗ)² ≥ 2n² (1−δ)(1−ρⱼₗ)²/m.`
+> n² (wⱼ+wₗ) (1−ρⱼₗ)² ≥ 2n² (1−δ)(1−ρⱼₗ)²/m.
 
 This is at least (1−o(1)) 2R² in probability. The argument uses many possible test strings. A single two-branch cat would keep a diagonal fidelity contribution of one half, too large to settle the full curve.
 

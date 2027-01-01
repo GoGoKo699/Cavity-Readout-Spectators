@@ -8,7 +8,7 @@ An orthogonal change of optical modes separates the received target into a singl
 
 For each remaining mode measure momentum, conjugate to its real displacement. In momentum representation translating the vacuum wave packet by position d multiplies it by exp(−i d p), with d = √2 times the real amplitude in units where the vacuum variance is 1/2. Thus the density of each report is independent of z. Its phase is known and linear in z. Apply the opposite single-spin Z rotations, controlled by the reports. The collected spectator field then leaves no record of z. This step needs no target value. Only lost light suppresses coherences. The resulting multiplier on entry (z,y) is exactly
 
-> `exp(−g ‖A(z−y)‖²/2).`
+> exp(−g ‖A(z−y)‖²/2).
 
 This describes the ideal continuous-outcome receiver. It assumes a lossless mode mixer and exact phase correction after collection.
 
