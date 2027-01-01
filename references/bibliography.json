@@ -1,0 +1,38 @@
+[
+  {
+    "authors": "John Watrous",
+    "title": "The Theory of Quantum Information (2018)",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf",
+    "relation": "Sections 3.1.1 and 3.2 cover discrimination and fidelity. We use squared fidelity against a pure joint input."
+  },
+  {
+    "authors": "Emma Deist et al.",
+    "title": "Mid-circuit cavity measurement in a neutral atom array",
+    "url": "https://arxiv.org/abs/2205.14138",
+    "relation": "Experimental context for retaining quantum information during measurement of an individual atom."
+  },
+  {
+    "authors": "Beili Hu et al.",
+    "title": "Site-selective cavity readout and classical error correction of a 5-bit atomic register",
+    "url": "https://arxiv.org/abs/2408.15329",
+    "relation": "A site-selective implementation. Equal pointer couplings and sign-only control in the benchmark restrict the allowed physical mechanism."
+  },
+  {
+    "authors": "Shijun Guan et al.",
+    "title": "Collective coupling of over 100 individually trapped atoms to a single cavity mode",
+    "url": "https://arxiv.org/abs/2611.20393",
+    "relation": "Motivation for shared-mode readout. The real linear pointer model and large-array fidelity limit are theoretical."
+  },
+  {
+    "authors": "A. Frisk Kockum, L. Tornberg and G. Johansson",
+    "title": "Undoing measurement-induced dephasing in circuit QED",
+    "url": "https://arxiv.org/abs/1202.2386",
+    "relation": "Relevant precedent for using measured fields to undo dephasing. Here the matching converse comes from information in modes lost to all possible receivers."
+  },
+  {
+    "authors": "Francesco Buscemi",
+    "title": "Channel correction via quantum erasure",
+    "url": "https://arxiv.org/abs/quant-ph/0611111",
+    "relation": "General environment-assisted correction background. The sign matrix geometry determines the explicit fidelity curve here."
+  }
+]
