@@ -1,0 +1,13 @@
+# Protecting spectator spins during a cavity readout
+
+How much spectator coherence can survive reading one target through a shared lossy pointer? In sign-controlled coherent readout, Hadamard echoes and quadrature erasure attain the optimal worst-case spectator fidelity in the growing pulse and array limit, including the crossover when the pulse count reaches the number of spins.
+
+Use README.md for the headline and qualifications. Follow the argument in this order.
+
+- science/model.md — A sign-controlled optical pointer. Specify the allowed controls, target accuracy and spectator criterion.
+- science/echo.md — Echo schedule and quantum erasure. Build the receiver and bound its fidelity for every entangled input.
+- science/bound.md — A converse from many spectator strings. Use an inaccessible loss record to bound every receiver, including joint recovery.
+
+- learning/README.md and learning/MILESTONES.md — prerequisite translation, worked example and dependencies.
+- references/README.md and references/bibliography.json — source attribution and comparison limits.
+- verification/README.md and verification/check.py — reproducible finite diagnostics. Refer to the scientific proofs for general claims.
